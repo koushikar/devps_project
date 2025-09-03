@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InnerHTML Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+      background-color: #4CAF50;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="heading">Hello, World!</h1>
+  <p id="message">This is the original message.</p>
+  
+  <button onclick="changeContent()">Click Me</button>
+
+  <script>
+    function changeContent() {
+      // Change text using innerHTML
+      document.getElementById("heading").innerHTML = "Welcome to My Webpage!";
+      document.getElementById("message").innerHTML = "The content has been updated using <b>innerHTML</b>!";
+    }
+  </script>
+</body>
+</html>
